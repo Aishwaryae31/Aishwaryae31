@@ -51,4 +51,4 @@ Built a full-stack platform using Spring Boot, Java, MySQL, REST APIs, Jenkins, 
 
 GitHub: https://github.com/Aishwaryae31
 
-LinkedIn: https://www.linkedin.com/in/aishwarya-marshettiwar
+LinkedIn: [https://www.linkedin.com/in/aishwarya-marshettiwar](https://www.linkedin.com/in/aishwarya-marshettiwar-49079b378/)
