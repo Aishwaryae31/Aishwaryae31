@@ -62,6 +62,13 @@ Blue-green vs canary rollouts with Argo Rollouts, GitOps with Argo CD, getting a
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aishwaryae31&layout=compact&langs_count=6&title_color=5BC0BE&text_color=C9D1D9&bg_color=0F2027&border_color=203A43" height="165" alt="Top languages" />
 
 </div>
+## 🐍 Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aishwaryae31/Aishwaryae31/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aishwaryae31/Aishwaryae31/output/github-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Aishwaryae31/Aishwaryae31/output/github-snake.svg">
+</picture>
 
 <!-- SNAKE: uncomment this block after the "Generate snake" workflow has run once (see snake.yml)
 <div align="center">
