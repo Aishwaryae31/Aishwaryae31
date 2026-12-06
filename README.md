@@ -1,54 +1,34 @@
-# Aishwarya Marshettiwar
+# Put this file at .github/workflows/snake.yml in the Aishwaryae31/Aishwaryae31 repo.
+# After the first successful run, an "output" branch appears with the SVGs,
+# and you can uncomment the SNAKE block in README.md.
+name: Generate snake
 
-Information Technology undergraduate at MKSSS Cummins College of Engineering for Women, Pune.
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main   # change to master if that's your default branch
 
-## About Me
+permissions:
+  contents: write
 
-I am passionate about software development, artificial intelligence, and building scalable solutions that solve real-world problems. My interests include full-stack development, backend engineering, data analytics, machine learning, and AI-powered applications.
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
 
-## Technical Skills
-
-**Languages:** Java, Python, JavaScript, SQL
-
-**Frontend:** React, TypeScript, HTML, CSS, Tailwind CSS
-
-**Backend:** Flask, Spring Boot, REST APIs
-
-**Databases:** MongoDB, MySQL, SQLite
-
-**Tools:** Git, GitHub, Jenkins, Postman, Vercel
-
-## Featured Projects
-
-### AI-Powered Job Outreach Assistant
-
-Built an end-to-end recruitment automation platform using Python, Playwright, Streamlit, NLP, and Pandas. Automated recruiter discovery, resume parsing, skill extraction, and job-resume matching while integrating Gmail SMTP and analytics dashboards.
-
-### Data-Driven Skill Demand Analysis & Forecasting
-
-Developed a job market analytics platform using Flask, Pandas, Scikit-learn, ARIMA, and Chart.js. Analyzed over 10,000 job postings and identified trends across 50+ technical skills through an interactive dashboard.
-
-### Alumni Mentorship Platform
-
-Built a full-stack platform using Spring Boot, Java, MySQL, REST APIs, Jenkins, and JUnit. Implemented authentication, role-based dashboards, session scheduling, and CI/CD workflows for streamlined deployment.
-
-## Areas of Interest
-
-* Full Stack Development
-* Artificial Intelligence & Machine Learning
-* Backend Engineering
-* Data Analytics
-* Open Source Contributions
-
-## Achievements
-
-* Solved 150+ problems on LeetCode
-* Oracle Certification – Fundamentals of Generative AI
-* HackerRank SQL (Basic)
-* HackerRank SQL (Intermediate)
-
-## Contact
-
-GitHub: https://github.com/Aishwaryae31
-
-LinkedIn: [https://www.linkedin.com/in/aishwarya-marshettiwar](https://www.linkedin.com/in/aishwarya-marshettiwar-49079b378/)
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
